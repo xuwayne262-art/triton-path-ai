@@ -26,21 +26,21 @@
       "code": "WI27",
       "name": "Winter 2027",
       "path": "terms/WI27",
-      "v": "WI27@2026-12-21T16:22:59Z~2026-12-22T08:23:06.232Z",
-      "refreshed": "2026-12-21 16:22:59+00",
-      "retrieved": "2026-12-22T08:23:06.232Z",
+      "v": "WI27@2026-12-22T16:49:06Z~2026-12-22T21:38:07.739Z",
+      "refreshed": "2026-12-22 16:49:06+00",
+      "retrieved": "2026-12-22T21:38:07.739Z",
       "counts": {
-        "listings": 2520,
-        "courses": 2384,
-        "sections": 8265,
-        "meetings": 12418,
-        "subjects": 183,
+        "listings": 2517,
+        "courses": 2381,
+        "sections": 8313,
+        "meetings": 12445,
+        "subjects": 182,
         "pages": 53
       },
       "summary": {
-        "courses": 2408,
-        "sections": 8376,
-        "meetings": 12567
+        "courses": 2404,
+        "sections": 8424,
+        "meetings": 12594
       },
       "features": {
         "rooms": false,
